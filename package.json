@@ -12,15 +12,15 @@
     "new:reading": "scripts/new-reading.sh"
   },
   "dependencies": {
-    "@astrojs/solid-js": "7.0.2",
+    "@astrojs/solid-js": "7.1.6",
     "@seonbi/node": "^0.2.2",
-    "astro": "7.2.10",
+    "astro": "7.4.14",
     "js-yaml": "^5.2.2",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.3.3",
     "markdown-it-footnote": "^4.0.0",
     "markdown-it-title": "^4.0.0",
     "sass": "^1.80.0",
-    "solid-js": "^1.9.14"
+    "solid-js": "^1.9.20"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
@@ -33,6 +33,9 @@
     "@types/node": "^26.1.2",
     "smol-toml": "^1.7.1",
     "typescript": "^5.9.3"
+  },
+  "resolutions": {
+    "node-gyp/tar": "^8.0.0"
   },
   "packageManager": "yarn@4.18.0+sha512.fcb8716fe7cd0eece141ffc18b92193a9df9204c1ba83189c288835223fc0bbe64af473bab0d5e9927a7daeb5caf2bb07eb2787cc9338ca040ea125f2a1f2f7e"
 }
